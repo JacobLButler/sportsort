@@ -64,7 +64,9 @@ export function validatePuzzles(file) {
         fail('"source" is still the example.com placeholder');
       }
     }
-    if ('sourceName' in puzzle && !isText(puzzle.sourceName)) fail('"sourceName" is empty');
+    for (const key of ['sourceName', 'credit']) {
+      if (key in puzzle && !isText(puzzle[key])) fail(`"${key}" is empty`);
+    }
     if ('sample' in puzzle && typeof puzzle.sample !== 'boolean') {
       fail('"sample" must be true or false');
     }

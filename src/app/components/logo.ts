@@ -58,8 +58,8 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
   styles: `
     svg {
       display: block;
-      width: auto;
-      height: 2.25rem;
+      width: 100%;
+      max-width: 12rem;
     }
   `,
 })

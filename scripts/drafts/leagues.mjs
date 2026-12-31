@@ -1,8 +1,12 @@
 // To add a league, write a file like nba.mjs and list it here. Leagues take turns day by day.
+import { mlb } from './mlb.mjs';
 import { nba } from './nba.mjs';
 import { nfl } from './nfl.mjs';
 
-export const LEAGUES = [nfl, nba];
+/** Teams shown by city, so they need no "the". */
+const CITY_NAMES = ['Cleveland', 'Washington'];
+
+export const LEAGUES = [nfl, nba, mlb];
 
 /** Every category in every league, with {team} templates expanded to one per team. */
 export function allCategories(leagues = LEAGUES) {
@@ -17,7 +21,7 @@ export function allCategories(leagues = LEAGUES) {
         key: `${base.template}-${code.toLowerCase()}`,
         label: template.label.replace(
           '{team}',
-          league.teams[code] === 'Washington' ? 'Washington' : `the ${league.teams[code]}`,
+          CITY_NAMES.includes(league.teams[code]) ? league.teams[code] : `the ${league.teams[code]}`,
         ),
         opponent: code,
       }));

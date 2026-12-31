@@ -4,6 +4,7 @@ import { validatePuzzles } from '../validate-puzzles.mjs';
 import { parseCsv } from './data.mjs';
 import { RULES, addDays, candidates, contextLine, daysBetween, describe, isFair, makePuzzle } from './generate.mjs';
 import { LEAGUES, allCategories } from './leagues.mjs';
+import { addGames, addLahman, battingStats, combine, mlb, pitchingStats, teamCode as mlbTeamCode, usualPosition as mlbPosition } from './mlb.mjs';
 import { addEspnSeason, addSeason as addNbaSeason, gameStats, nba, teamCode, usualPosition } from './nba.mjs';
 import { addSeason as addNflSeason, nfl } from './nfl.mjs';
 
@@ -79,7 +80,7 @@ test('follows the variety rules over 90 days, with leagues taking turns', () => 
   const history = puzzles.map((p) => describe(p));
   for (const [i, a] of history.entries()) {
     if (i) assert.notEqual(a.category.league, history[i - 1].category.league);
-    if (i > 1) assert.notEqual(a.category.kind, history[i - 2].category.kind);
+    if (i >= LEAGUES.length) assert.notEqual(a.category.kind, history[i - LEAGUES.length].category.kind);
     for (const b of history.slice(0, i)) {
       const days = daysBetween(a.date, b.date);
       if (days < RULES.categoryDays) assert.notEqual(a.category.key, b.category.key);
@@ -154,4 +155,52 @@ test('NBA: reads ESPN totals in both formats', () => {
   );
   assert.deepEqual(espn[7].stats, { points: 1204, freeThrows: 320, fta: 400 });
   assert.equal(usualPosition({ F: 2, 'G-F': 3, G: 9 }), 'G');
+});
+
+test('can leave out stats that only one source has', () => {
+  const data = fakeData();
+  const puzzles = [];
+  for (let i = 0; i < 60; i++) {
+    puzzles.push(makePuzzle(data, addDays('2027-01-01', i), puzzles, [], { checkedOnly: true }));
+  }
+  assert.ok(puzzles.map((p) => describe(p).category).every((c) => c.check || c.counted));
+});
+
+test('MLB: adds up regular-season games only, once each, under one code per team', async () => {
+  const lines = [
+    'id,team,stattype,date,opp,gametype,b_hr,b_h',
+    'a,FLO,value,20030401,CAL,regular,2,4',
+    'a,FLO,official,20030401,CAL,regular,1,4',
+    'a,FLO,value,20031018,NYA,worldseries,1,1',
+    'a,FLO,value,19690401,NYN,regular,1,1',
+  ];
+  const totals = {};
+  await addGames(totals, lines, ['b_hr', 'b_h'], battingStats);
+  assert.equal(totals.a.games, 1);
+  assert.deepEqual([totals.a.stats.homeRuns, totals.a.stats.games2Homers, totals.a.stats.games4Hits], [2, 1, 1]);
+  assert.deepEqual([Object.keys(totals.a.teams), Object.keys(totals.a.against)], [['MIA'], ['ANA']]);
+  assert.equal(mlbTeamCode('OAK'), 'ATH');
+  await assert.rejects(addGames({}, ['id,team', 'a,FLO'], [], battingStats), /no longer has a "stattype" column/);
+});
+
+test('MLB: a shutout is a complete game without a run', () => {
+  assert.equal(pitchingStats({ p_cg: '1', p_r: '0', p_k: '10' }).pShutouts, 1);
+  assert.equal(pitchingStats({ p_cg: '1', p_r: '1' }).pShutouts, 0);
+  assert.equal(pitchingStats({ p_cg: '', p_r: '0' }).pShutouts, 0);
+});
+
+test('MLB: joins batting with pitching, and season totals with careers', () => {
+  const part = (first, last, games, stats) => ({ first, last, games, teams: { ATL: games }, stats, against: { NYN: stats } });
+  const both = combine(part(1990, 2000, 300, { hits: 90 }), part(1989, 2001, 350, { pWins: 200 }), 'SP');
+  assert.deepEqual([both.games, both.first, both.last], [350, 1989, 2001]);
+  assert.deepEqual(both.against.NYN, { hits: 90, pWins: 200 });
+  assert.equal(contextLine(both, mlb), 'SP, Braves, 1989–2001');
+
+  const careers = {};
+  addLahman(careers, 'playerID,yearID,HR\na,1990,10\na,1989,5', { homeRuns: ['b_hr', 'HR'] });
+  assert.deepEqual(careers.a, { first: 1989, stats: { homeRuns: 15 } });
+
+  const games = { P: 0, SP: 0, C: 0, '1B': 5, '2B': 0, '3B': 0, SS: 80, OF: 10, DH: 0, fielding: 95 };
+  assert.equal(mlbPosition(games), 'SS');
+  assert.equal(mlbPosition({ ...games, P: 200, SP: 20 }), 'RP');
 });

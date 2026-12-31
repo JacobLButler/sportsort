@@ -1,50 +1,25 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  ElementRef,
-  computed,
-  inject,
-  viewChild,
-} from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, viewChild } from '@angular/core';
 import { winRate } from '../core/stats';
 import { GameStore } from '../state/game-store';
+import { Dialog } from './dialog';
 
 @Component({
   selector: 'app-stats-dialog',
+  imports: [Dialog],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <dialog #dialog aria-labelledby="stats-title" (click)="closeOnBackdrop($event)">
-      <div class="body">
-        <h2 id="stats-title">Your stats</h2>
-        <dl>
-          @for (row of rows(); track row.label) {
-            <div>
-              <dt>{{ row.label }}</dt>
-              <dd>{{ row.value }}</dd>
-            </div>
-          }
-        </dl>
-        <button type="button" class="button" (click)="dialog.close()">Close</button>
-      </div>
-    </dialog>
+    <app-dialog heading="Your stats">
+      <dl>
+        @for (row of rows(); track row.label) {
+          <div>
+            <dt>{{ row.label }}</dt>
+            <dd>{{ row.value }}</dd>
+          </div>
+        }
+      </dl>
+    </app-dialog>
   `,
   styles: `
-    dialog {
-      width: min(22rem, calc(100vw - 2rem));
-      padding: 0;
-      border: 0;
-      border-radius: 0.75rem;
-      background: var(--card);
-      color: var(--ink);
-    }
-    dialog::backdrop {
-      background: rgb(0 0 0 / 0.5);
-    }
-    .body {
-      display: grid;
-      gap: 1rem;
-      padding: 1.25rem;
-    }
     dl {
       margin: 0;
     }
@@ -64,7 +39,7 @@ import { GameStore } from '../state/game-store';
 })
 export class StatsDialog {
   private readonly store = inject(GameStore);
-  private readonly dialog = viewChild.required<ElementRef<HTMLDialogElement>>('dialog');
+  private readonly dialog = viewChild.required(Dialog);
 
   protected readonly rows = computed(() => {
     const stats = this.store.stats();
@@ -78,10 +53,6 @@ export class StatsDialog {
   });
 
   open(): void {
-    this.dialog().nativeElement.showModal();
-  }
-
-  protected closeOnBackdrop(event: MouseEvent): void {
-    if (event.target === this.dialog().nativeElement) this.dialog().nativeElement.close();
+    this.dialog().open();
   }
 }

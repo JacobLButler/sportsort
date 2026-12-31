@@ -8,6 +8,7 @@
     "build": "ng build",
     "test": "ng test",
     "test:scripts": "node --test \"scripts/**/*.test.mjs\"",
+    "visits": "node scripts/visits.mjs",
     "validate": "node scripts/validate-puzzles.mjs",
     "draft": "node scripts/drafts/cli.mjs draft",
     "reject": "node scripts/drafts/cli.mjs reject",
@@ -27,15 +28,16 @@
   },
   "private": true,
   "dependencies": {
+    "@angular/cdk": "^21.0.0",
     "@angular/common": "^21.0.0",
     "@angular/compiler": "^21.0.0",
     "@angular/core": "^21.0.0",
     "@angular/platform-browser": "^21.0.0",
-    "rxjs": "~7.8.0",
-    "tslib": "^2.3.0",
-    "@angular/cdk": "^21.0.0",
     "@fontsource/barlow": "^5.0.0",
-    "@fontsource/barlow-condensed": "^5.0.0"
+    "@fontsource/barlow-condensed": "^5.0.0",
+    "@netlify/blobs": "^11.1.15",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
   },
   "devDependencies": {
     "@angular/build": "^21.0.0",

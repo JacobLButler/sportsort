@@ -17,7 +17,7 @@ export const RULES = {
 
 const SAMPLES = 20000;
 const SHORTLIST = 60;
-const TEAM_WEIGHT = 8;
+const TEAM_WEIGHT = 2;
 
 const sum = (stats, columns) => columns.reduce((total, c) => total + (stats?.[c] ?? 0), 0);
 const dayNumber = (day) => Math.round(Date.parse(day) / 86_400_000);
@@ -39,6 +39,8 @@ export function candidates(data, category) {
         p.known &&
         p.wholeCareer &&
         p.last <= data.latestSeason - RULES.retiredSeasons &&
+        // For things counted game by game, the sources must agree on the stat they're counted from.
+        (!category.basis || p.stats[category.basis] === p.check[category.basis]) &&
         // Both sources must agree on the career total.
         (!category.check ||
           (p.check !== null && sum(p.stats, category.columns) === sum(p.check, category.check))),
@@ -88,8 +90,9 @@ export function describe(puzzle, categories = allCategories()) {
 /**
  * Makes the puzzle for one date. `data` holds each league's totals by key, `existing` is every
  * other puzzle, before or after it, and `rejected` lists puzzle ids not to offer again.
+ * `checkedOnly` leaves out stats that only one source has.
  */
-export function makePuzzle(data, date, existing, rejected = []) {
+export function makePuzzle(data, date, existing, rejected = [], { checkedOnly = false } = {}) {
   const categories = allCategories();
   const history = existing.map((p) => describe(p, categories)).filter((h) => h.category);
   const within = (days) => history.filter((h) => daysBetween(h.date, date) < days);
@@ -110,6 +113,7 @@ export function makePuzzle(data, date, existing, rejected = []) {
     (c) =>
       !usedCategories.has(c.key) &&
       !usedTemplates.has(c.template) &&
+      (!checkedOnly || c.check || c.counted) &&
       !rejected.includes(`${date}-${c.key}`),
   );
   // A weighted shuffle of templates. Ones with a version per team come up more often, so the
@@ -146,6 +150,7 @@ function toPuzzle(data, date, category, group) {
     asOf: data.fetched,
     source: league.source,
     sourceName: league.sourceName,
+    ...(league.credit && { credit: league.credit }),
     // Alphabetical, so the file doesn't give the order away at a glance.
     players: group
       .map(({ player, value }) => ({ name: player.name, context: contextLine(player, league), value }))

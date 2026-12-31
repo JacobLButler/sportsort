@@ -17,6 +17,8 @@ export interface Puzzle {
   source: string;
   /** Link text for the source, including any credit its licence asks for. */
   sourceName?: string;
+  /** Wording the source requires, shown in full with the result. */
+  credit?: string;
   /** Marks made-up data, so the UI can say so. */
   sample?: boolean;
   players: Player[];

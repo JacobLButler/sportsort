@@ -1,5 +1,6 @@
 <header>
   <app-logo />
+  <button type="button" class="button" aria-label="How to play" (click)="helpDialog().open()">?</button>
   <button type="button" class="button" (click)="statsDialog.open()">Stats</button>
 </header>
 
@@ -61,4 +62,5 @@
   }
 </main>
 
+<app-help-dialog />
 <app-stats-dialog #statsDialog />

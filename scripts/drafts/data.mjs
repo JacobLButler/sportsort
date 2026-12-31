@@ -1,6 +1,8 @@
 // Shared download, CSV and caching helpers for the league files.
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
-import { gunzipSync } from 'node:zlib';
+import { createInterface } from 'node:readline';
+import { Readable } from 'node:stream';
+import { createInflateRaw, gunzipSync } from 'node:zlib';
 
 const CACHE_DIR = new URL('../../.cache/drafts/', import.meta.url);
 const CACHE_DAYS = 7;
@@ -59,6 +61,24 @@ async function download({ url, optional = false }) {
   if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
   const bytes = Buffer.from(await response.arrayBuffer());
   return (url.endsWith('.gz') ? gunzipSync(bytes) : bytes).toString('utf8');
+}
+
+/** Downloads a zip file, which may be large. */
+export async function downloadZip(url) {
+  const response = await fetch(url, { signal: AbortSignal.timeout(600_000) });
+  if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
+  return Buffer.from(await response.arrayBuffer());
+}
+
+/** Streams the lines of the first file in a zip. Unzipped, some are too big to hold as text. */
+export function zipLines(zip) {
+  if (zip.readUInt32LE(0) !== 0x04034b50 || zip.readUInt16LE(8) !== 8) {
+    throw new Error('The download is not the kind of zip file expected.');
+  }
+  const start = 30 + zip.readUInt16LE(26) + zip.readUInt16LE(28);
+  // The compressed data marks its own end, so what follows it in the zip is ignored.
+  const input = Readable.from([zip.subarray(start)]).pipe(createInflateRaw());
+  return createInterface({ input, crlfDelay: Infinity });
 }
 
 export function range(first, last) {

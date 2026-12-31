@@ -1,3 +1,4 @@
+import { DOCUMENT } from '@angular/common';
 import {
   ChangeDetectionStrategy,
   Component,
@@ -36,6 +37,9 @@ import { AttemptGrid } from './attempt-grid';
       Correct as of {{ asOf() }}.
       <a [href]="puzzle().source" target="_blank" rel="noopener">{{ sourceText() }}</a>
     </p>
+    @if (puzzle().credit; as credit) {
+      <p class="note">{{ credit }}</p>
+    }
   `,
   styles: `
     :host {
@@ -72,9 +76,12 @@ export class Result {
   protected readonly store = inject(GameStore);
   readonly puzzle = input.required<Puzzle>();
 
+  /** Wherever the game is hosted, so it stays right if the address changes. */
+  private readonly siteUrl = inject(DOCUMENT).location.origin;
+
   protected readonly shareStatus = signal('');
   protected readonly manualCopy = signal(false);
-  protected readonly text = computed(() => shareText(this.puzzle().date, this.store.marks()));
+  protected readonly text = computed(() => shareText(this.puzzle().date, this.store.marks(), this.siteUrl));
   protected readonly asOf = computed(() => formatDay(this.puzzle().asOf));
   protected readonly sourceText = computed(() => {
     const name = this.puzzle().sourceName;

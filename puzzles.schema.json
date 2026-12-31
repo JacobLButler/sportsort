@@ -23,6 +23,7 @@
         "asOf": { "$ref": "#/definitions/date", "description": "The day the values were checked." },
         "source": { "type": "string", "pattern": "^https?://", "description": "Where the values came from." },
         "sourceName": { "$ref": "#/definitions/text", "description": "Link text for the source, including any credit its licence asks for." },
+        "credit": { "$ref": "#/definitions/text", "description": "Wording the source requires, shown in full with the result." },
         "sample": { "type": "boolean", "description": "True for made-up data." },
         "players": {
           "type": "array",

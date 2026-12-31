@@ -37,6 +37,24 @@ export class GameStorage {
     this.write('game', game);
   }
 
+  /** The last day this device was counted as a visitor. */
+  lastVisit(): DayKey | null {
+    const day = this.read('visit');
+    return typeof day === 'string' ? day : null;
+  }
+
+  saveLastVisit(day: DayKey): void {
+    this.write('visit', day);
+  }
+
+  hasSeenHelp(): boolean {
+    return this.read('seen-help') === true;
+  }
+
+  saveSeenHelp(): void {
+    this.write('seen-help', true);
+  }
+
   clearGame(): void {
     this.remove(`${this.prefix}:game`);
   }

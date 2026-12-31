@@ -8,12 +8,19 @@
 header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 0.5rem;
   margin-bottom: 0.75rem;
 }
 
+header app-logo {
+  flex: 1;
+  min-width: 0;
+}
+
 header .button {
+  min-width: 2.75rem;
   min-height: 2.75rem;
+  padding: 0 0.875rem;
 }
 
 main {

@@ -33,7 +33,7 @@ function review(puzzles) {
     const note = check
       ? 'Career totals match in both sources.'
       : counted
-        ? 'Counted from game logs. Career points and games match in both sources.'
+        ? 'Counted game by game. The related career totals match in both sources.'
         : '**Check by hand:** only one source has this stat.';
     return [`## ${puzzle.date}: ${puzzle.stat} (${puzzle.sport})`, '', ...rows, '', note].join('\n');
   });
@@ -59,11 +59,13 @@ async function draft(args) {
 
   // Carry on after the last puzzle, or from tomorrow if they have run out.
   const taken = [...published, ...drafts.puzzles].map((p) => p.date);
-  let date = addDays([localToday(), ...taken].sort().at(-1), 1);
+  let date = option(args, '--from') ?? addDays([localToday(), ...taken].sort().at(-1), 1);
+  if (taken.includes(date)) throw new Error(`There is already a puzzle for ${date}.`);
+  const options = { checkedOnly: args.includes('--checked-only') };
   const first = date;
   for (let i = 0; i < days; i++, date = addDays(date, 1)) {
     drafts.puzzles.push(
-      makePuzzle(data, date, [...published, ...drafts.puzzles], drafts.rejected),
+      makePuzzle(data, date, [...published, ...drafts.puzzles], drafts.rejected, options),
     );
   }
   saveDrafts(drafts);
