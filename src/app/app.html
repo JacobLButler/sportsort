@@ -38,19 +38,19 @@
 
     @if (store.outcome() === 'playing') {
       <app-board [puzzle]="puzzle" />
-      <div class="actions">
-        <app-attempt-grid [marks]="store.marks()" />
+      <button
+        type="button"
+        class="button primary"
+        [disabled]="!store.canSubmit()"
+        (click)="store.submit()"
+      >
+        Check order
+      </button>
+      <div class="progress">
         <p role="status">{{ status() }}</p>
-        <button
-          type="button"
-          class="button primary"
-          [disabled]="!store.canSubmit()"
-          (click)="store.submit()"
-        >
-          Check order
-        </button>
+        <app-attempt-grid [marks]="store.marks()" />
       </div>
-      <p class="hint">Drag to reorder, or tap two players to swap them.</p>
+      <p class="hint centered">Drag to reorder, or tap two players to swap them.</p>
     } @else {
       <app-reveal [puzzle]="puzzle" [marks]="store.locked()" [animate]="store.endedNow()" />
       <app-result [puzzle]="puzzle" />
