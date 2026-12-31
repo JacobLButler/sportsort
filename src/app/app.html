@@ -1,0 +1,64 @@
+<header>
+  <app-logo />
+  <button type="button" class="button" (click)="statsDialog.open()">Stats</button>
+</header>
+
+<main>
+  @if (store.newPuzzleReady()) {
+    <p class="notice">
+      Today’s puzzle is ready.
+      <button type="button" class="button" (click)="store.openToday()">Play it</button>
+    </p>
+  }
+
+  @switch (store.loadState()) {
+    @case ('loading') {
+      <p>Loading today’s puzzle…</p>
+    }
+    @case ('none') {
+      <h1>No puzzle today</h1>
+      <p>Come back tomorrow for the next one.</p>
+    }
+    @case ('error') {
+      <h1>Today’s puzzle didn’t load</h1>
+      <p>Check your connection, then try again.</p>
+      <button type="button" class="button primary" (click)="store.openToday()">Try again</button>
+    }
+  }
+
+  @if (store.puzzle(); as puzzle) {
+    <div class="question">
+      <h1>{{ puzzle.stat }}</h1>
+      <p>{{ puzzle.sport }}. Highest at the top.</p>
+      @if (puzzle.sample) {
+        <p class="hint">Sample puzzle: these players and numbers are made up.</p>
+      }
+    </div>
+
+    @if (store.outcome() === 'playing') {
+      <app-board [puzzle]="puzzle" />
+      <div class="actions">
+        <app-attempt-grid [marks]="store.marks()" />
+        <p role="status">{{ status() }}</p>
+        <button
+          type="button"
+          class="button primary"
+          [disabled]="!store.canSubmit()"
+          (click)="store.submit()"
+        >
+          Check order
+        </button>
+      </div>
+      <p class="hint">Drag to reorder, or tap two players to swap them.</p>
+    } @else {
+      <app-reveal [puzzle]="puzzle" [marks]="store.locked()" [animate]="store.endedNow()" />
+      <app-result [puzzle]="puzzle" />
+    }
+  }
+
+  @if (devMode) {
+    <app-dev-tools />
+  }
+</main>
+
+<app-stats-dialog #statsDialog />

@@ -1,0 +1,1235 @@
+{
+  "puzzles": [
+    {
+      "id": "2027-02-28-nba-assists-vs-por",
+      "date": "2027-02-28",
+      "sport": "NBA regular season",
+      "stat": "Career assists against the Trail Blazers",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Baron Davis",
+          "context": "G, Hornets, 1999–2012",
+          "value": 235
+        },
+        {
+          "name": "Chauncey Billups",
+          "context": "G, Pistons, 1997–2014",
+          "value": 204
+        },
+        {
+          "name": "Dirk Nowitzki",
+          "context": "F, Mavericks, 1998–2019",
+          "value": 172
+        },
+        {
+          "name": "Lamar Odom",
+          "context": "F, Lakers, 1999–2013",
+          "value": 154
+        },
+        {
+          "name": "Lou Williams",
+          "context": "G, 76ers, 2005–2022",
+          "value": 110
+        },
+        {
+          "name": "Vince Carter",
+          "context": "G-F, Raptors, 1998–2020",
+          "value": 95
+        }
+      ]
+    },
+    {
+      "id": "2027-03-01-nfl-rush-yards-vs-ne",
+      "date": "2027-03-01",
+      "sport": "NFL regular season",
+      "stat": "Career rushing yards against the Patriots",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Chris Johnson",
+          "context": "RB, Titans, 2008–2017",
+          "value": 225
+        },
+        {
+          "name": "Frank Gore",
+          "context": "RB, 49ers, 2005–2020",
+          "value": 503
+        },
+        {
+          "name": "Le'Veon Bell",
+          "context": "RB, Steelers, 2013–2021",
+          "value": 377
+        },
+        {
+          "name": "Ray Rice",
+          "context": "RB, Ravens, 2008–2013",
+          "value": 332
+        },
+        {
+          "name": "Ricky Williams",
+          "context": "RB, Dolphins, 1999–2011",
+          "value": 917
+        },
+        {
+          "name": "Willis McGahee",
+          "context": "RB, Ravens, 2004–2013",
+          "value": 608
+        }
+      ]
+    },
+    {
+      "id": "2027-03-02-nba-turnovers-vs-lac",
+      "date": "2027-03-02",
+      "sport": "NBA regular season",
+      "stat": "Career turnovers against the Clippers",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Al Jefferson",
+          "context": "C, Jazz, 2004–2018",
+          "value": 50
+        },
+        {
+          "name": "Allen Iverson",
+          "context": "G, 76ers, 1996–2010",
+          "value": 86
+        },
+        {
+          "name": "Amar'e Stoudemire",
+          "context": "F-C, Suns, 2002–2016",
+          "value": 66
+        },
+        {
+          "name": "Antoine Walker",
+          "context": "F, Celtics, 1996–2008",
+          "value": 57
+        },
+        {
+          "name": "Dwyane Wade",
+          "context": "G, Heat, 2003–2019",
+          "value": 77
+        },
+        {
+          "name": "Tony Parker",
+          "context": "G, Spurs, 2001–2019",
+          "value": 102
+        }
+      ]
+    },
+    {
+      "id": "2027-03-03-nfl-rec-yards-vs-atl",
+      "date": "2027-03-03",
+      "sport": "NFL regular season",
+      "stat": "Career receiving yards against the Falcons",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Antonio Brown",
+          "context": "WR, Steelers, 2010–2021",
+          "value": 472
+        },
+        {
+          "name": "Jordy Nelson",
+          "context": "WR, Packers, 2008–2018",
+          "value": 417
+        },
+        {
+          "name": "Michael Thomas",
+          "context": "WR, Saints, 2016–2023",
+          "value": 1043
+        },
+        {
+          "name": "Reggie Wayne",
+          "context": "WR, Colts, 2001–2014",
+          "value": 231
+        },
+        {
+          "name": "Santana Moss",
+          "context": "WR, Washington, 2001–2014",
+          "value": 314
+        },
+        {
+          "name": "Vincent Jackson",
+          "context": "WR, Chargers, 2005–2016",
+          "value": 644
+        }
+      ]
+    },
+    {
+      "id": "2027-03-04-nba-points-vs-sac",
+      "date": "2027-03-04",
+      "sport": "NBA regular season",
+      "stat": "Career points against the Kings",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Chris Bosh",
+          "context": "F, Raptors, 2003–2016",
+          "value": 441
+        },
+        {
+          "name": "Dwight Howard",
+          "context": "C, Magic, 2004–2022",
+          "value": 595
+        },
+        {
+          "name": "Kemba Walker",
+          "context": "G, Hornets, 2011–2023",
+          "value": 340
+        },
+        {
+          "name": "LaMarcus Aldridge",
+          "context": "F, Trail Blazers, 2006–2022",
+          "value": 852
+        },
+        {
+          "name": "Paul Millsap",
+          "context": "F, Jazz, 2006–2022",
+          "value": 516
+        },
+        {
+          "name": "Tim Duncan",
+          "context": "F-C, Spurs, 1997–2016",
+          "value": 1296
+        }
+      ]
+    },
+    {
+      "id": "2027-03-05-nfl-forced-fumbles",
+      "date": "2027-03-05",
+      "sport": "NFL regular season",
+      "stat": "Career fumbles forced",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Brian Urlacher",
+          "context": "MLB, Bears, 2000–2012",
+          "value": 12
+        },
+        {
+          "name": "Geno Atkins",
+          "context": "DT, Bengals, 2010–2020",
+          "value": 8
+        },
+        {
+          "name": "Jevon Kearse",
+          "context": "DE, Titans, 1999–2009",
+          "value": 26
+        },
+        {
+          "name": "Julius Peppers",
+          "context": "DE, Panthers, 2002–2018",
+          "value": 51
+        },
+        {
+          "name": "Patrick Willis",
+          "context": "ILB, 49ers, 2007–2014",
+          "value": 16
+        },
+        {
+          "name": "Tamba Hali",
+          "context": "OLB, Chiefs, 2006–2017",
+          "value": 31
+        }
+      ]
+    },
+    {
+      "id": "2027-03-06-nba-fouls-vs-atl",
+      "date": "2027-03-06",
+      "sport": "NBA regular season",
+      "stat": "Career fouls against the Hawks",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Elton Brand",
+          "context": "F, Clippers, 1999–2016",
+          "value": 79
+        },
+        {
+          "name": "Monta Ellis",
+          "context": "G, Warriors, 2005–2017",
+          "value": 54
+        },
+        {
+          "name": "Paul Pierce",
+          "context": "F, Celtics, 1998–2017",
+          "value": 155
+        },
+        {
+          "name": "Richard Hamilton",
+          "context": "G, Pistons, 1999–2013",
+          "value": 97
+        },
+        {
+          "name": "Thaddeus Young",
+          "context": "F, 76ers, 2007–2024",
+          "value": 118
+        },
+        {
+          "name": "Tracy McGrady",
+          "context": "G, Rockets, 1997–2012",
+          "value": 60
+        }
+      ]
+    },
+    {
+      "id": "2027-03-07-nfl-pass-tds-vs-lv",
+      "date": "2027-03-07",
+      "sport": "NFL regular season",
+      "stat": "Career touchdown passes against the Raiders",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Ben Roethlisberger",
+          "context": "QB, Steelers, 2004–2021",
+          "value": 16
+        },
+        {
+          "name": "Drew Brees",
+          "context": "QB, Saints, 2001–2020",
+          "value": 24
+        },
+        {
+          "name": "Matt Cassel",
+          "context": "QB, Chiefs, 2005–2018",
+          "value": 8
+        },
+        {
+          "name": "Matt Schaub",
+          "context": "QB, Texans, 2004–2020",
+          "value": 5
+        },
+        {
+          "name": "Ryan Tannehill",
+          "context": "QB, Dolphins, 2012–2023",
+          "value": 10
+        },
+        {
+          "name": "Tom Brady",
+          "context": "QB, Patriots, 2000–2022",
+          "value": 12
+        }
+      ]
+    },
+    {
+      "id": "2027-03-08-nba-rebounds-vs-min",
+      "date": "2027-03-08",
+      "sport": "NBA regular season",
+      "stat": "Career rebounds against the Timberwolves",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Blake Griffin",
+          "context": "F, Clippers, 2010–2023",
+          "value": 243
+        },
+        {
+          "name": "Ray Allen",
+          "context": "G, Bucks, 1996–2014",
+          "value": 169
+        },
+        {
+          "name": "Rudy Gay",
+          "context": "F, Grizzlies, 2006–2023",
+          "value": 285
+        },
+        {
+          "name": "Steve Nash",
+          "context": "G, Suns, 1996–2014",
+          "value": 188
+        },
+        {
+          "name": "Tyson Chandler",
+          "context": "C, Bulls, 2001–2020",
+          "value": 361
+        },
+        {
+          "name": "Zach Randolph",
+          "context": "F, Grizzlies, 2001–2018",
+          "value": 429
+        }
+      ]
+    },
+    {
+      "id": "2027-03-09-nfl-sacked-vs-det",
+      "date": "2027-03-09",
+      "sport": "NFL regular season",
+      "stat": "Career times sacked by the Lions",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Carson Palmer",
+          "context": "QB, Bengals, 2004–2017",
+          "value": 11
+        },
+        {
+          "name": "Daunte Culpepper",
+          "context": "QB, Vikings, 1999–2009",
+          "value": 24
+        },
+        {
+          "name": "Jay Cutler",
+          "context": "QB, Bears, 2006–2017",
+          "value": 38
+        },
+        {
+          "name": "Kyle Orton",
+          "context": "QB, Broncos, 2005–2014",
+          "value": 8
+        },
+        {
+          "name": "Matt Ryan",
+          "context": "QB, Falcons, 2008–2022",
+          "value": 14
+        },
+        {
+          "name": "Mike Vick",
+          "context": "QB, Falcons, 2001–2015",
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "2027-03-10-nba-offensive-rebounds",
+      "date": "2027-03-10",
+      "sport": "NBA regular season",
+      "stat": "Career offensive rebounds",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Andre Iguodala",
+          "context": "G-F, 76ers, 2004–2023",
+          "value": 1118
+        },
+        {
+          "name": "Antawn Jamison",
+          "context": "F, Wizards, 1998–2014",
+          "value": 2557
+        },
+        {
+          "name": "Carlos Boozer",
+          "context": "F, Jazz, 2002–2015",
+          "value": 2037
+        },
+        {
+          "name": "Corey Maggette",
+          "context": "F, Clippers, 1999–2013",
+          "value": 915
+        },
+        {
+          "name": "DeMarcus Cousins",
+          "context": "C, Kings, 2010–2022",
+          "value": 1692
+        },
+        {
+          "name": "Rashard Lewis",
+          "context": "F, SuperSonics, 1998–2014",
+          "value": 1418
+        }
+      ]
+    },
+    {
+      "id": "2027-03-11-nfl-catches-vs-tb",
+      "date": "2027-03-11",
+      "sport": "NFL regular season",
+      "stat": "Career catches against the Buccaneers",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Alge Crumpler",
+          "context": "TE, Falcons, 2001–2010",
+          "value": 28
+        },
+        {
+          "name": "Amari Cooper",
+          "context": "WR, Cowboys, 2015–2024",
+          "value": 36
+        },
+        {
+          "name": "Jason Witten",
+          "context": "TE, Cowboys, 2003–2020",
+          "value": 32
+        },
+        {
+          "name": "Jimmy Graham",
+          "context": "TE, Saints, 2010–2023",
+          "value": 53
+        },
+        {
+          "name": "Julio Jones",
+          "context": "WR, Falcons, 2011–2023",
+          "value": 114
+        },
+        {
+          "name": "Roddy White",
+          "context": "WR, Falcons, 2005–2015",
+          "value": 82
+        }
+      ]
+    },
+    {
+      "id": "2027-03-12-nba-assists-vs-tor",
+      "date": "2027-03-12",
+      "sport": "NBA regular season",
+      "stat": "Career assists against the Raptors",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Andre Miller",
+          "context": "G, Nuggets, 1999–2016",
+          "value": 308
+        },
+        {
+          "name": "Joe Johnson",
+          "context": "G, Hawks, 2001–2022",
+          "value": 219
+        },
+        {
+          "name": "Josh Smith",
+          "context": "F, Hawks, 2004–2018",
+          "value": 109
+        },
+        {
+          "name": "Metta World Peace",
+          "context": "F, Lakers, 1999–2017",
+          "value": 83
+        },
+        {
+          "name": "Mike Bibby",
+          "context": "G, Kings, 1998–2012",
+          "value": 152
+        },
+        {
+          "name": "Stephon Marbury",
+          "context": "G, Knicks, 1996–2009",
+          "value": 276
+        }
+      ]
+    },
+    {
+      "id": "2027-03-13-nfl-wr-penalties",
+      "date": "2027-03-13",
+      "sport": "NFL regular season",
+      "stat": "Career accepted penalties on a wide receiver",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "A.J. Green",
+          "context": "WR, Bengals, 2011–2022",
+          "value": 39
+        },
+        {
+          "name": "Andre Johnson",
+          "context": "WR, Texans, 2003–2016",
+          "value": 15
+        },
+        {
+          "name": "Anquan Boldin",
+          "context": "WR, Cardinals, 2003–2016",
+          "value": 65
+        },
+        {
+          "name": "Demaryius Thomas",
+          "context": "WR, Broncos, 2010–2019",
+          "value": 25
+        },
+        {
+          "name": "Larry Fitzgerald",
+          "context": "WR, Cardinals, 2004–2020",
+          "value": 32
+        },
+        {
+          "name": "Torry Holt",
+          "context": "WR, Rams, 1999–2009",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "id": "2027-03-14-nba-fouls-vs-nyk",
+      "date": "2027-03-14",
+      "sport": "NBA regular season",
+      "stat": "Career fouls against the Knicks",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Baron Davis",
+          "context": "G, Hornets, 1999–2012",
+          "value": 90
+        },
+        {
+          "name": "Carmelo Anthony",
+          "context": "F, Nuggets, 2003–2022",
+          "value": 63
+        },
+        {
+          "name": "Jason Richardson",
+          "context": "G, Warriors, 2001–2015",
+          "value": 52
+        },
+        {
+          "name": "Kobe Bryant",
+          "context": "G, Lakers, 1996–2016",
+          "value": 81
+        },
+        {
+          "name": "Richard Jefferson",
+          "context": "F, Nets, 2001–2018",
+          "value": 106
+        },
+        {
+          "name": "Vince Carter",
+          "context": "G-F, Raptors, 1998–2020",
+          "value": 164
+        }
+      ]
+    },
+    {
+      "id": "2027-03-15-nfl-rec-yards-vs-ne",
+      "date": "2027-03-15",
+      "sport": "NFL regular season",
+      "stat": "Career receiving yards against the Patriots",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Brandon Marshall",
+          "context": "WR, Broncos, 2006–2018",
+          "value": 882
+        },
+        {
+          "name": "Golden Tate",
+          "context": "WR, Lions, 2010–2020",
+          "value": 315
+        },
+        {
+          "name": "Jarvis Landry",
+          "context": "WR, Dolphins, 2014–2022",
+          "value": 660
+        },
+        {
+          "name": "Mike Wallace",
+          "context": "WR, Steelers, 2009–2018",
+          "value": 589
+        },
+        {
+          "name": "Robert Woods",
+          "context": "WR, Rams, 2013–2024",
+          "value": 437
+        },
+        {
+          "name": "T.Y. Hilton",
+          "context": "WR, Colts, 2012–2022",
+          "value": 217
+        }
+      ]
+    },
+    {
+      "id": "2027-03-16-nba-rebounds-vs-mia",
+      "date": "2027-03-16",
+      "sport": "NBA regular season",
+      "stat": "Career rebounds against the Heat",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Allen Iverson",
+          "context": "G, 76ers, 1996–2010",
+          "value": 156
+        },
+        {
+          "name": "Antoine Walker",
+          "context": "F, Celtics, 1996–2008",
+          "value": 268
+        },
+        {
+          "name": "Ben Wallace",
+          "context": "F-C, Pistons, 1996–2012",
+          "value": 494
+        },
+        {
+          "name": "Pau Gasol",
+          "context": "F-C, Grizzlies, 2001–2019",
+          "value": 346
+        },
+        {
+          "name": "Serge Ibaka",
+          "context": "F, Thunder, 2009–2023",
+          "value": 215
+        },
+        {
+          "name": "Shareef Abdur-Rahim",
+          "context": "F, Grizzlies, 1996–2008",
+          "value": 176
+        }
+      ]
+    },
+    {
+      "id": "2027-03-17-nfl-catches-40",
+      "date": "2027-03-17",
+      "sport": "NFL regular season",
+      "stat": "Career catches of 40 yards or more",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Calvin Johnson",
+          "context": "WR, Lions, 2007–2015",
+          "value": 41
+        },
+        {
+          "name": "DeSean Jackson",
+          "context": "WR, Eagles, 2008–2022",
+          "value": 71
+        },
+        {
+          "name": "Dez Bryant",
+          "context": "WR, Cowboys, 2010–2020",
+          "value": 27
+        },
+        {
+          "name": "Laveranues Coles",
+          "context": "WR, Jets, 2000–2009",
+          "value": 17
+        },
+        {
+          "name": "Reggie Wayne",
+          "context": "WR, Colts, 2001–2014",
+          "value": 33
+        },
+        {
+          "name": "Steve Smith",
+          "context": "WR, Panthers, 2001–2016",
+          "value": 55
+        }
+      ]
+    },
+    {
+      "id": "2027-03-18-nba-turnovers-vs-atl",
+      "date": "2027-03-18",
+      "sport": "NBA regular season",
+      "stat": "Career turnovers against the Hawks",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Chauncey Billups",
+          "context": "G, Pistons, 1997–2014",
+          "value": 54
+        },
+        {
+          "name": "Derrick Rose",
+          "context": "G, Bulls, 2008–2024",
+          "value": 89
+        },
+        {
+          "name": "Dwight Howard",
+          "context": "C, Magic, 2004–2022",
+          "value": 147
+        },
+        {
+          "name": "Jason Terry",
+          "context": "G, Mavericks, 1999–2018",
+          "value": 47
+        },
+        {
+          "name": "John Wall",
+          "context": "G, Wizards, 2010–2023",
+          "value": 108
+        },
+        {
+          "name": "Tony Parker",
+          "context": "G, Spurs, 2001–2019",
+          "value": 66
+        }
+      ]
+    },
+    {
+      "id": "2027-03-19-nfl-catches-vs-phi",
+      "date": "2027-03-19",
+      "sport": "NFL regular season",
+      "stat": "Career catches against the Eagles",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Andre Roberts",
+          "context": "WR, Cardinals, 2010–2022",
+          "value": 16
+        },
+        {
+          "name": "Antonio Brown",
+          "context": "WR, Steelers, 2010–2021",
+          "value": 28
+        },
+        {
+          "name": "Chris Cooley",
+          "context": "TE, Washington, 2004–2012",
+          "value": 51
+        },
+        {
+          "name": "Santana Moss",
+          "context": "WR, Washington, 2001–2014",
+          "value": 60
+        },
+        {
+          "name": "Vernon Davis",
+          "context": "TE, 49ers, 2006–2019",
+          "value": 33
+        },
+        {
+          "name": "Vincent Jackson",
+          "context": "WR, Chargers, 2005–2016",
+          "value": 20
+        }
+      ]
+    },
+    {
+      "id": "2027-03-20-nba-steals",
+      "date": "2027-03-20",
+      "sport": "NBA regular season",
+      "stat": "Career steals",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Amar'e Stoudemire",
+          "context": "F-C, Suns, 2002–2016",
+          "value": 636
+        },
+        {
+          "name": "Deron Williams",
+          "context": "G, Jazz, 2005–2017",
+          "value": 867
+        },
+        {
+          "name": "Dirk Nowitzki",
+          "context": "F, Mavericks, 1998–2019",
+          "value": 1210
+        },
+        {
+          "name": "Dwyane Wade",
+          "context": "G, Heat, 2003–2019",
+          "value": 1620
+        },
+        {
+          "name": "Manu Ginobili",
+          "context": "G, Spurs, 2002–2018",
+          "value": 1392
+        },
+        {
+          "name": "Tim Duncan",
+          "context": "F-C, Spurs, 1997–2016",
+          "value": 1025
+        }
+      ]
+    },
+    {
+      "id": "2027-03-21-nfl-sacked-vs-phi",
+      "date": "2027-03-21",
+      "sport": "NFL regular season",
+      "stat": "Career times sacked by the Eagles",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Alex Smith",
+          "context": "QB, 49ers, 2005–2020",
+          "value": 23
+        },
+        {
+          "name": "Cam Newton",
+          "context": "QB, Panthers, 2011–2021",
+          "value": 16
+        },
+        {
+          "name": "Drew Brees",
+          "context": "QB, Saints, 2001–2020",
+          "value": 13
+        },
+        {
+          "name": "Matt Cassel",
+          "context": "QB, Chiefs, 2005–2018",
+          "value": 10
+        },
+        {
+          "name": "Ryan Fitzpatrick",
+          "context": "QB, Bills, 2005–2021",
+          "value": 19
+        },
+        {
+          "name": "Tony Romo",
+          "context": "QB, Cowboys, 2005–2016",
+          "value": 37
+        }
+      ]
+    },
+    {
+      "id": "2027-03-22-nba-missed-threes",
+      "date": "2027-03-22",
+      "sport": "NBA regular season",
+      "stat": "Career three-pointers missed",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Michael Redd",
+          "context": "G, Bucks, 2000–2012",
+          "value": 1706
+        },
+        {
+          "name": "Paul Pierce",
+          "context": "F, Celtics, 1998–2017",
+          "value": 3673
+        },
+        {
+          "name": "Ray Allen",
+          "context": "G, Bucks, 1996–2014",
+          "value": 4456
+        },
+        {
+          "name": "Stephen Jackson",
+          "context": "F-G, Spurs, 2000–2014",
+          "value": 2511
+        },
+        {
+          "name": "Steve Nash",
+          "context": "G, Suns, 1996–2014",
+          "value": 2254
+        },
+        {
+          "name": "Thaddeus Young",
+          "context": "F, 76ers, 2007–2024",
+          "value": 1071
+        }
+      ]
+    },
+    {
+      "id": "2027-03-23-nfl-pass-tds-vs-ind",
+      "date": "2027-03-23",
+      "sport": "NFL regular season",
+      "stat": "Career touchdown passes against the Colts",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Ben Roethlisberger",
+          "context": "QB, Steelers, 2004–2021",
+          "value": 20
+        },
+        {
+          "name": "David Garrard",
+          "context": "QB, Jaguars, 2002–2010",
+          "value": 11
+        },
+        {
+          "name": "Derek Carr",
+          "context": "QB, Raiders, 2014–2024",
+          "value": 15
+        },
+        {
+          "name": "Eli Manning",
+          "context": "QB, Giants, 2004–2019",
+          "value": 7
+        },
+        {
+          "name": "Matt Ryan",
+          "context": "QB, Falcons, 2008–2022",
+          "value": 9
+        },
+        {
+          "name": "Tom Brady",
+          "context": "QB, Patriots, 2000–2022",
+          "value": 33
+        }
+      ]
+    },
+    {
+      "id": "2027-03-24-nba-assists-vs-was",
+      "date": "2027-03-24",
+      "sport": "NBA regular season",
+      "stat": "Career assists against the Wizards",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Blake Griffin",
+          "context": "F, Clippers, 2010–2023",
+          "value": 90
+        },
+        {
+          "name": "Kemba Walker",
+          "context": "G, Hornets, 2011–2023",
+          "value": 198
+        },
+        {
+          "name": "Lou Williams",
+          "context": "G, 76ers, 2005–2022",
+          "value": 138
+        },
+        {
+          "name": "Paul Millsap",
+          "context": "F, Jazz, 2006–2022",
+          "value": 81
+        },
+        {
+          "name": "Raymond Felton",
+          "context": "G, Bobcats, 2005–2019",
+          "value": 254
+        },
+        {
+          "name": "Tracy McGrady",
+          "context": "G, Rockets, 1997–2012",
+          "value": 168
+        }
+      ]
+    },
+    {
+      "id": "2027-03-25-nfl-rush-yards-vs-cin",
+      "date": "2027-03-25",
+      "sport": "NFL regular season",
+      "stat": "Career rushing yards against the Bengals",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Chris Johnson",
+          "context": "RB, Titans, 2008–2017",
+          "value": 236
+        },
+        {
+          "name": "Frank Gore",
+          "context": "RB, 49ers, 2005–2020",
+          "value": 401
+        },
+        {
+          "name": "Jamaal Charles",
+          "context": "RB, Chiefs, 2008–2018",
+          "value": 280
+        },
+        {
+          "name": "Le'Veon Bell",
+          "context": "RB, Steelers, 2013–2021",
+          "value": 647
+        },
+        {
+          "name": "Ray Rice",
+          "context": "RB, Ravens, 2008–2013",
+          "value": 799
+        },
+        {
+          "name": "Willis McGahee",
+          "context": "RB, Ravens, 2004–2013",
+          "value": 467
+        }
+      ]
+    },
+    {
+      "id": "2027-03-26-nba-fouls",
+      "date": "2027-03-26",
+      "sport": "NBA regular season",
+      "stat": "Career fouls committed",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Andre Miller",
+          "context": "G, Nuggets, 1999–2016",
+          "value": 2882
+        },
+        {
+          "name": "Antawn Jamison",
+          "context": "F, Wizards, 1998–2014",
+          "value": 2580
+        },
+        {
+          "name": "Joe Johnson",
+          "context": "G, Hawks, 2001–2022",
+          "value": 2252
+        },
+        {
+          "name": "Kevin Martin",
+          "context": "G, Kings, 2004–2016",
+          "value": 1361
+        },
+        {
+          "name": "Ricky Rubio",
+          "context": "G, Timberwolves, 2011–2023",
+          "value": 1738
+        },
+        {
+          "name": "Stephon Marbury",
+          "context": "G, Knicks, 1996–2009",
+          "value": 2014
+        }
+      ]
+    },
+    {
+      "id": "2027-03-27-nfl-rec-yards-vs-min",
+      "date": "2027-03-27",
+      "sport": "NFL regular season",
+      "stat": "Career receiving yards against the Vikings",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Amari Cooper",
+          "context": "WR, Cowboys, 2015–2024",
+          "value": 429
+        },
+        {
+          "name": "Andre Johnson",
+          "context": "WR, Texans, 2003–2016",
+          "value": 359
+        },
+        {
+          "name": "Demaryius Thomas",
+          "context": "WR, Broncos, 2010–2019",
+          "value": 237
+        },
+        {
+          "name": "Devin Hester",
+          "context": "WR, Bears, 2006–2016",
+          "value": 493
+        },
+        {
+          "name": "Emmanuel Sanders",
+          "context": "WR, Broncos, 2010–2021",
+          "value": 208
+        },
+        {
+          "name": "Roddy White",
+          "context": "WR, Falcons, 2005–2015",
+          "value": 318
+        }
+      ]
+    },
+    {
+      "id": "2027-03-28-nba-rebounds-vs-mil",
+      "date": "2027-03-28",
+      "sport": "NBA regular season",
+      "stat": "Career rebounds against the Bucks",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs",
+      "sourceName": "SportsDataverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Chris Bosh",
+          "context": "F, Raptors, 2003–2016",
+          "value": 356
+        },
+        {
+          "name": "David Lee",
+          "context": "F-C, Knicks, 2005–2017",
+          "value": 234
+        },
+        {
+          "name": "Elton Brand",
+          "context": "F, Clippers, 1999–2016",
+          "value": 320
+        },
+        {
+          "name": "Kobe Bryant",
+          "context": "G, Lakers, 1996–2016",
+          "value": 162
+        },
+        {
+          "name": "Luol Deng",
+          "context": "F, Bulls, 2004–2019",
+          "value": 279
+        },
+        {
+          "name": "Rudy Gay",
+          "context": "F, Grizzlies, 2006–2023",
+          "value": 194
+        }
+      ]
+    },
+    {
+      "id": "2027-03-29-nfl-rb-td-catches",
+      "date": "2027-03-29",
+      "sport": "NFL regular season",
+      "stat": "Career touchdown catches by a running back",
+      "asOf": "2026-12-28",
+      "source": "https://github.com/nflverse/nflverse-data/releases/tag/stats_player",
+      "sourceName": "nflverse, CC BY 4.0",
+      "players": [
+        {
+          "name": "Adrian Peterson",
+          "context": "RB, Vikings, 2007–2021",
+          "value": 6
+        },
+        {
+          "name": "Edgerrin James",
+          "context": "RB, Colts, 1999–2009",
+          "value": 11
+        },
+        {
+          "name": "Jamal Lewis",
+          "context": "RB, Ravens, 2000–2009",
+          "value": 4
+        },
+        {
+          "name": "LeSean McCoy",
+          "context": "RB, Eagles, 2009–2020",
+          "value": 16
+        },
+        {
+          "name": "Marshawn Lynch",
+          "context": "RB, Seahawks, 2007–2019",
+          "value": 9
+        },
+        {
+          "name": "Melvin Gordon",
+          "context": "RB, Chargers, 2015–2023",
+          "value": 14
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}
